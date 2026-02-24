@@ -1,0 +1,1556 @@
+{
+  "version": "1.0.0",
+  "categories": {
+    "general": {
+      "description": "Universal technology-agnostic prompts",
+      "alwaysInstall": true,
+      "prompts": [
+        {
+          "file": "general/code-review.prompt.md",
+          "name": "Code Review",
+          "description": "Code review with quality checklist",
+          "tags": [
+            "review",
+            "quality"
+          ]
+        },
+        {
+          "file": "general/refactor.prompt.md",
+          "name": "Refactor",
+          "description": "Code refactoring while preserving contracts",
+          "tags": [
+            "refactor",
+            "clean-code"
+          ]
+        },
+        {
+          "file": "general/explain.prompt.md",
+          "name": "Explain Code",
+          "description": "Detailed code explanation",
+          "tags": [
+            "explain",
+            "learning"
+          ]
+        },
+        {
+          "file": "general/debug.prompt.md",
+          "name": "Debug",
+          "description": "Bug analysis and fix proposal",
+          "tags": [
+            "debug",
+            "fix"
+          ]
+        },
+        {
+          "file": "general/unit-tests.prompt.md",
+          "name": "Unit Tests",
+          "description": "Unit test generation with full coverage",
+          "tags": [
+            "tests",
+            "unit"
+          ]
+        },
+        {
+          "file": "general/performance.prompt.md",
+          "name": "Performance Optimization",
+          "description": "Code performance analysis and optimization",
+          "tags": [
+            "performance",
+            "optimization"
+          ]
+        },
+        {
+          "file": "general/security.prompt.md",
+          "name": "Security Audit",
+          "description": "Security-focused code review",
+          "tags": [
+            "security",
+            "audit"
+          ]
+        },
+        {
+          "file": "general/repository-audit.prompt.md",
+          "name": "Repository Audit",
+          "description": "Comprehensive repository audit checking TypeScript correctness, imports, tests, configs, and consistency",
+          "tags": [
+            "audit",
+            "quality",
+            "repository",
+            "ci"
+          ]
+        }
+      ]
+    },
+    "architecture": {
+      "description": "Architecture design prompts",
+      "alwaysInstall": true,
+      "prompts": [
+        {
+          "file": "architecture/design-pattern.prompt.md",
+          "name": "Design Pattern",
+          "description": "Design pattern selection and implementation",
+          "tags": [
+            "patterns",
+            "design"
+          ]
+        },
+        {
+          "file": "architecture/api-design-rest.prompt.md",
+          "name": "REST API Design",
+          "description": "REST API design",
+          "tags": [
+            "api",
+            "rest",
+            "design"
+          ]
+        },
+        {
+          "file": "architecture/database-schema.prompt.md",
+          "name": "Database Schema",
+          "description": "Database schema design",
+          "tags": [
+            "database",
+            "schema",
+            "sql"
+          ]
+        },
+        {
+          "file": "architecture/adr.prompt.md",
+          "name": "ADR",
+          "description": "Architecture Decision Record",
+          "tags": [
+            "adr",
+            "documentation",
+            "architecture"
+          ]
+        }
+      ]
+    },
+    "git": {
+      "description": "Git workflow prompts — commits, PRs, branches, releases",
+      "alwaysInstall": true,
+      "prompts": [
+        {
+          "file": "git/commit-message.prompt.md",
+          "name": "Commit Message",
+          "description": "Conventional Commits message generation",
+          "tags": [
+            "git",
+            "commit",
+            "conventional-commits"
+          ]
+        },
+        {
+          "file": "git/pr-description.prompt.md",
+          "name": "PR Description",
+          "description": "Pull Request description generation",
+          "tags": [
+            "git",
+            "pr",
+            "pull-request"
+          ]
+        },
+        {
+          "file": "git/branch-name.prompt.md",
+          "name": "Branch Name",
+          "description": "Branch name suggestion based on task",
+          "tags": [
+            "git",
+            "branch",
+            "naming"
+          ]
+        },
+        {
+          "file": "git/release-notes.prompt.md",
+          "name": "Release Notes",
+          "description": "Release notes generation from change list",
+          "tags": [
+            "git",
+            "release",
+            "notes"
+          ]
+        }
+      ]
+    },
+    "testing": {
+      "description": "Advanced testing strategies — mutation, contract, load, data factories",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "testing/mutation-testing.prompt.md",
+          "name": "Mutation Testing",
+          "description": "Test quality verification through code mutations",
+          "tags": [
+            "test",
+            "mutation",
+            "quality"
+          ]
+        },
+        {
+          "file": "testing/contract-tests.prompt.md",
+          "name": "Contract Tests",
+          "description": "API contract tests between services",
+          "tags": [
+            "test",
+            "contract",
+            "pact",
+            "api"
+          ]
+        },
+        {
+          "file": "testing/load-tests.prompt.md",
+          "name": "Load Tests",
+          "description": "Load and performance testing",
+          "tags": [
+            "test",
+            "load",
+            "performance",
+            "k6"
+          ]
+        },
+        {
+          "file": "testing/test-strategy.prompt.md",
+          "name": "Test Strategy",
+          "description": "Testing strategy for project or feature",
+          "tags": [
+            "test",
+            "strategy",
+            "planning"
+          ]
+        },
+        {
+          "file": "testing/test-data-factory.prompt.md",
+          "name": "Test Data Factory",
+          "description": "Test data factories — builders, fixtures, seeds",
+          "tags": [
+            "test",
+            "factory",
+            "fixtures",
+            "data"
+          ]
+        }
+      ]
+    },
+    "database": {
+      "description": "Database management — migrations, seeds, optimization, backup",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "database/migration.prompt.md",
+          "name": "Database Migration",
+          "description": "Safe database migration generation",
+          "tags": [
+            "database",
+            "migration",
+            "schema"
+          ]
+        },
+        {
+          "file": "database/seed.prompt.md",
+          "name": "Database Seed",
+          "description": "Seed data generation for dev and tests",
+          "tags": [
+            "database",
+            "seed",
+            "data"
+          ]
+        },
+        {
+          "file": "database/backup-restore.prompt.md",
+          "name": "Backup & Restore",
+          "description": "Database backup/restore strategy and scripts",
+          "tags": [
+            "database",
+            "backup",
+            "restore",
+            "disaster-recovery"
+          ]
+        },
+        {
+          "file": "database/query-optimization.prompt.md",
+          "name": "Query Optimization",
+          "description": "SQL query analysis and optimization",
+          "tags": [
+            "database",
+            "sql",
+            "performance",
+            "optimization"
+          ]
+        },
+        {
+          "file": "database/index-strategy.prompt.md",
+          "name": "Index Strategy",
+          "description": "Indexing strategy — selection, analysis, maintenance",
+          "tags": [
+            "database",
+            "index",
+            "performance"
+          ]
+        }
+      ]
+    },
+    "ai": {
+      "description": "AI/ML prompts — prompt engineering, RAG, fine-tuning, evaluation",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "ai/prompt-engineering.prompt.md",
+          "name": "Prompt Engineering",
+          "description": "LLM prompt design and optimization",
+          "tags": [
+            "ai",
+            "prompt",
+            "llm",
+            "engineering"
+          ]
+        },
+        {
+          "file": "ai/rag-pipeline.prompt.md",
+          "name": "RAG Pipeline",
+          "description": "RAG pipeline design — retrieval, chunking, generation",
+          "tags": [
+            "ai",
+            "rag",
+            "retrieval",
+            "embeddings"
+          ]
+        },
+        {
+          "file": "ai/fine-tuning.prompt.md",
+          "name": "Fine-Tuning",
+          "description": "Data preparation and model fine-tuning strategy",
+          "tags": [
+            "ai",
+            "fine-tuning",
+            "training",
+            "dataset"
+          ]
+        },
+        {
+          "file": "ai/embedding-strategy.prompt.md",
+          "name": "Embedding Strategy",
+          "description": "Embedding strategy — model, chunking, storage, search",
+          "tags": [
+            "ai",
+            "embeddings",
+            "vector",
+            "search"
+          ]
+        },
+        {
+          "file": "ai/ai-evaluation.prompt.md",
+          "name": "AI Evaluation",
+          "description": "AI response quality evaluation — metrics, benchmarks, tests",
+          "tags": [
+            "ai",
+            "evaluation",
+            "metrics",
+            "testing"
+          ]
+        }
+      ]
+    },
+    "mobile": {
+      "description": "Mobile app prompts — React Native and Flutter",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "mobile/react-native-screen.prompt.md",
+          "name": "React Native Screen",
+          "description": "React Native screen with navigation and state",
+          "tags": [
+            "mobile",
+            "react-native",
+            "screen",
+            "ui"
+          ]
+        },
+        {
+          "file": "mobile/react-native-navigation.prompt.md",
+          "name": "React Native Navigation",
+          "description": "React Navigation configuration",
+          "tags": [
+            "mobile",
+            "react-native",
+            "navigation"
+          ]
+        },
+        {
+          "file": "mobile/flutter-widget.prompt.md",
+          "name": "Flutter Widget",
+          "description": "Fully typed Flutter widget generation",
+          "tags": [
+            "mobile",
+            "flutter",
+            "widget",
+            "dart"
+          ]
+        },
+        {
+          "file": "mobile/flutter-state.prompt.md",
+          "name": "Flutter State Management",
+          "description": "Flutter state management — Riverpod, Bloc, Provider",
+          "tags": [
+            "mobile",
+            "flutter",
+            "state",
+            "bloc",
+            "riverpod"
+          ]
+        },
+        {
+          "file": "mobile/mobile-performance.prompt.md",
+          "name": "Mobile Performance",
+          "description": "Mobile app performance optimization",
+          "tags": [
+            "mobile",
+            "performance",
+            "optimization"
+          ]
+        }
+      ]
+    },
+    "devops": {
+      "description": "DevOps and CI/CD prompts",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "devops/dockerfile.prompt.md",
+          "name": "Dockerfile",
+          "description": "Optimized Dockerfile generation",
+          "tags": [
+            "docker",
+            "container"
+          ]
+        },
+        {
+          "file": "devops/github-actions.prompt.md",
+          "name": "GitHub Actions",
+          "description": "CI/CD workflow generation",
+          "tags": [
+            "ci",
+            "cd",
+            "github-actions"
+          ]
+        },
+        {
+          "file": "devops/docker-compose.prompt.md",
+          "name": "Docker Compose",
+          "description": "Docker Compose for dev environment",
+          "tags": [
+            "docker",
+            "compose",
+            "dev"
+          ]
+        }
+      ]
+    },
+    "documentation": {
+      "description": "Documentation generation prompts",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "documentation/readme.prompt.md",
+          "name": "README",
+          "description": "Project README.md generation",
+          "tags": [
+            "docs",
+            "readme"
+          ]
+        },
+        {
+          "file": "documentation/changelog.prompt.md",
+          "name": "Changelog",
+          "description": "CHANGELOG.md entry generation",
+          "tags": [
+            "docs",
+            "changelog",
+            "release"
+          ]
+        },
+        {
+          "file": "documentation/openapi-spec.prompt.md",
+          "name": "OpenAPI Spec",
+          "description": "OpenAPI 3.1 specification generation",
+          "tags": [
+            "docs",
+            "openapi",
+            "swagger"
+          ]
+        }
+      ]
+    },
+    "stacks/nestjs": {
+      "description": "NestJS-specific prompts",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "stacks/nestjs/module.prompt.md",
+          "name": "NestJS Module",
+          "description": "NestJS module generation",
+          "tags": [
+            "nestjs",
+            "module"
+          ]
+        },
+        {
+          "file": "stacks/nestjs/controller.prompt.md",
+          "name": "NestJS Controller",
+          "description": "CRUD controller generation",
+          "tags": [
+            "nestjs",
+            "controller",
+            "crud"
+          ]
+        },
+        {
+          "file": "stacks/nestjs/service.prompt.md",
+          "name": "NestJS Service",
+          "description": "Business logic service generation",
+          "tags": [
+            "nestjs",
+            "service"
+          ]
+        },
+        {
+          "file": "stacks/nestjs/dto.prompt.md",
+          "name": "NestJS DTO",
+          "description": "DTO with validation generation",
+          "tags": [
+            "nestjs",
+            "dto",
+            "validation"
+          ]
+        },
+        {
+          "file": "stacks/nestjs/guard.prompt.md",
+          "name": "NestJS Guard",
+          "description": "Authorization guard generation",
+          "tags": [
+            "nestjs",
+            "guard",
+            "auth"
+          ]
+        },
+        {
+          "file": "stacks/nestjs/interceptor.prompt.md",
+          "name": "NestJS Interceptor",
+          "description": "Interceptor generation",
+          "tags": [
+            "nestjs",
+            "interceptor"
+          ]
+        },
+        {
+          "file": "stacks/nestjs/test-e2e.prompt.md",
+          "name": "NestJS E2E Tests",
+          "description": "E2E test generation",
+          "tags": [
+            "nestjs",
+            "test",
+            "e2e"
+          ]
+        }
+      ]
+    },
+    "stacks/react": {
+      "description": "React-specific prompts",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "stacks/react/component.prompt.md",
+          "name": "React Component",
+          "description": "React component generation",
+          "tags": [
+            "react",
+            "component"
+          ]
+        },
+        {
+          "file": "stacks/react/hook.prompt.md",
+          "name": "React Hook",
+          "description": "Custom hook generation",
+          "tags": [
+            "react",
+            "hook"
+          ]
+        },
+        {
+          "file": "stacks/react/context.prompt.md",
+          "name": "React Context",
+          "description": "Context + Provider + Hook generation",
+          "tags": [
+            "react",
+            "context",
+            "state"
+          ]
+        },
+        {
+          "file": "stacks/react/test-rtl.prompt.md",
+          "name": "React Tests (RTL)",
+          "description": "React Testing Library test generation",
+          "tags": [
+            "react",
+            "test",
+            "rtl"
+          ]
+        }
+      ]
+    },
+    "stacks/python-fastapi": {
+      "description": "Python FastAPI-specific prompts",
+      "alwaysInstall": false,
+      "prompts": [
+        {
+          "file": "stacks/python-fastapi/endpoint.prompt.md",
+          "name": "FastAPI Endpoint",
+          "description": "FastAPI endpoint generation",
+          "tags": [
+            "python",
+            "fastapi",
+            "endpoint"
+          ]
+        },
+        {
+          "file": "stacks/python-fastapi/pydantic-model.prompt.md",
+          "name": "Pydantic Model",
+          "description": "Pydantic model with validation",
+          "tags": [
+            "python",
+            "pydantic",
+            "validation"
+          ]
+        },
+        {
+          "file": "stacks/python-fastapi/sqlalchemy-model.prompt.md",
+          "name": "SQLAlchemy Model",
+          "description": "SQLAlchemy 2.0 model generation",
+          "tags": [
+            "python",
+            "sqlalchemy",
+            "orm"
+          ]
+        },
+        {
+          "file": "stacks/python-fastapi/test-pytest.prompt.md",
+          "name": "Pytest Tests",
+          "description": "Pytest test generation",
+          "tags": [
+            "python",
+            "pytest",
+            "test"
+          ]
+        }
+      ]
+    },
+    "stacks/angular": {
+      "description": "Angular 17+ — standalone components, signals, NgRx, reactive forms",
+      "alwaysInstall": false,
+      "tags": [
+        "angular",
+        "typescript",
+        "frontend"
+      ],
+      "prompts": [
+        {
+          "file": "stacks/angular/angular-component.prompt.md",
+          "name": "Angular Component",
+          "description": "Standalone component with signals, OnPush, template",
+          "tags": [
+            "angular",
+            "component",
+            "signals"
+          ]
+        },
+        {
+          "file": "stacks/angular/angular-service.prompt.md",
+          "name": "Angular Service",
+          "description": "Injectable service with HttpClient, RxJS, error handling",
+          "tags": [
+            "angular",
+            "service",
+            "rxjs",
+            "http"
+          ]
+        },
+        {
+          "file": "stacks/angular/angular-module-routing.prompt.md",
+          "name": "Angular Routing",
+          "description": "Routing with lazy loading, guards, resolvers",
+          "tags": [
+            "angular",
+            "routing",
+            "lazy-loading",
+            "guards"
+          ]
+        },
+        {
+          "file": "stacks/angular/angular-reactive-forms.prompt.md",
+          "name": "Angular Reactive Forms",
+          "description": "Reactive forms with validation, typing, custom validators",
+          "tags": [
+            "angular",
+            "forms",
+            "reactive",
+            "validation"
+          ]
+        },
+        {
+          "file": "stacks/angular/angular-ngrx-store.prompt.md",
+          "name": "Angular NgRx Store",
+          "description": "NgRx — actions, reducers, effects, selectors, feature state",
+          "tags": [
+            "angular",
+            "ngrx",
+            "state",
+            "redux"
+          ]
+        }
+      ]
+    },
+    "stacks/nextjs": {
+      "description": "Next.js 14+ App Router — RSC, Server Actions, middleware, caching",
+      "alwaysInstall": false,
+      "tags": [
+        "nextjs",
+        "react",
+        "typescript",
+        "fullstack"
+      ],
+      "prompts": [
+        {
+          "file": "stacks/nextjs/nextjs-page.prompt.md",
+          "name": "Next.js Page",
+          "description": "App Router page with layout, loading, error, metadata",
+          "tags": [
+            "nextjs",
+            "page",
+            "rsc",
+            "app-router"
+          ]
+        },
+        {
+          "file": "stacks/nextjs/nextjs-api-route.prompt.md",
+          "name": "Next.js API Route",
+          "description": "Route Handler with validation, auth, error handling",
+          "tags": [
+            "nextjs",
+            "api",
+            "route-handler"
+          ]
+        },
+        {
+          "file": "stacks/nextjs/nextjs-server-actions.prompt.md",
+          "name": "Next.js Server Actions",
+          "description": "Server Actions with validation, revalidation, optimistic updates",
+          "tags": [
+            "nextjs",
+            "server-actions",
+            "mutations"
+          ]
+        },
+        {
+          "file": "stacks/nextjs/nextjs-middleware.prompt.md",
+          "name": "Next.js Middleware",
+          "description": "Edge middleware — auth, redirects, geolocation, rate limiting",
+          "tags": [
+            "nextjs",
+            "middleware",
+            "edge"
+          ]
+        },
+        {
+          "file": "stacks/nextjs/nextjs-data-fetching.prompt.md",
+          "name": "Next.js Data Fetching",
+          "description": "Fetching strategies — RSC, cache, revalidation, streaming",
+          "tags": [
+            "nextjs",
+            "data-fetching",
+            "caching",
+            "streaming"
+          ]
+        }
+      ]
+    },
+    "stacks/go-gin": {
+      "description": "Go + Gin — handlers, services, repositories, middleware, tests",
+      "alwaysInstall": false,
+      "tags": [
+        "go",
+        "golang",
+        "gin",
+        "backend"
+      ],
+      "prompts": [
+        {
+          "file": "stacks/go-gin/go-handler.prompt.md",
+          "name": "Go Gin Handler",
+          "description": "HTTP handler with validation, binding, response helpers",
+          "tags": [
+            "go",
+            "gin",
+            "handler",
+            "api"
+          ]
+        },
+        {
+          "file": "stacks/go-gin/go-service.prompt.md",
+          "name": "Go Service",
+          "description": "Business logic service with interface, DI, error handling",
+          "tags": [
+            "go",
+            "service",
+            "business-logic"
+          ]
+        },
+        {
+          "file": "stacks/go-gin/go-repository.prompt.md",
+          "name": "Go Repository",
+          "description": "Database repository with GORM/sqlx, transactions, query builder",
+          "tags": [
+            "go",
+            "repository",
+            "database",
+            "gorm"
+          ]
+        },
+        {
+          "file": "stacks/go-gin/go-middleware.prompt.md",
+          "name": "Go Gin Middleware",
+          "description": "Middleware — auth, logging, recovery, rate limiting, CORS",
+          "tags": [
+            "go",
+            "gin",
+            "middleware"
+          ]
+        },
+        {
+          "file": "stacks/go-gin/go-testing.prompt.md",
+          "name": "Go Testing",
+          "description": "Go tests — table-driven, httptest, mocks, testcontainers",
+          "tags": [
+            "go",
+            "testing",
+            "httptest"
+          ]
+        }
+      ]
+    },
+    "stacks/java-spring": {
+      "description": "Java 21+ Spring Boot 3 — REST, JPA, Security, tests",
+      "alwaysInstall": false,
+      "tags": [
+        "java",
+        "spring",
+        "spring-boot",
+        "backend"
+      ],
+      "prompts": [
+        {
+          "file": "stacks/java-spring/spring-controller.prompt.md",
+          "name": "Spring REST Controller",
+          "description": "RestController with validation, DTO mapping, exception handling",
+          "tags": [
+            "java",
+            "spring",
+            "controller",
+            "rest"
+          ]
+        },
+        {
+          "file": "stacks/java-spring/spring-service.prompt.md",
+          "name": "Spring Service",
+          "description": "Service with transactions, DI, business logic, events",
+          "tags": [
+            "java",
+            "spring",
+            "service",
+            "transactions"
+          ]
+        },
+        {
+          "file": "stacks/java-spring/spring-repository.prompt.md",
+          "name": "Spring Data Repository",
+          "description": "JPA repository, custom queries, specifications, projections",
+          "tags": [
+            "java",
+            "spring",
+            "jpa",
+            "repository"
+          ]
+        },
+        {
+          "file": "stacks/java-spring/spring-security.prompt.md",
+          "name": "Spring Security",
+          "description": "Security config — JWT, OAuth2, RBAC, method security",
+          "tags": [
+            "java",
+            "spring",
+            "security",
+            "jwt",
+            "oauth2"
+          ]
+        },
+        {
+          "file": "stacks/java-spring/spring-testing.prompt.md",
+          "name": "Spring Testing",
+          "description": "Tests — @WebMvcTest, @DataJpaTest, Testcontainers, MockMvc",
+          "tags": [
+            "java",
+            "spring",
+            "testing",
+            "junit",
+            "testcontainers"
+          ]
+        }
+      ]
+    }
+  },
+  "meta": {
+    "version": "1.0.0",
+    "totalPrompts": 77,
+    "lastUpdated": "2026-02-19T20:21:02.788Z"
+  },
+  "prompts": [
+    {
+      "name": "Ai Evaluation",
+      "description": "Design an AI evaluation framework: metrics, benchmarks, and tests",
+      "category": "ai",
+      "path": "ai/ai-evaluation.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Embedding Strategy",
+      "description": "",
+      "category": "ai",
+      "path": "ai/embedding-strategy.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Fine Tuning",
+      "description": "",
+      "category": "ai",
+      "path": "ai/fine-tuning.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Prompt Engineering",
+      "description": "",
+      "category": "ai",
+      "path": "ai/prompt-engineering.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Rag Pipeline",
+      "description": "",
+      "category": "ai",
+      "path": "ai/rag-pipeline.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Adr",
+      "description": "",
+      "category": "architecture",
+      "path": "architecture/adr.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Api Design Rest",
+      "description": "",
+      "category": "architecture",
+      "path": "architecture/api-design-rest.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Database Schema",
+      "description": "Design a database schema",
+      "category": "architecture",
+      "path": "architecture/database-schema.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Design Pattern",
+      "description": "",
+      "category": "architecture",
+      "path": "architecture/design-pattern.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Backup Restore",
+      "description": "",
+      "category": "database",
+      "path": "database/backup-restore.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Index Strategy",
+      "description": "",
+      "category": "database",
+      "path": "database/index-strategy.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Migration",
+      "description": "",
+      "category": "database",
+      "path": "database/migration.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Query Optimization",
+      "description": "",
+      "category": "database",
+      "path": "database/query-optimization.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Seed",
+      "description": "",
+      "category": "database",
+      "path": "database/seed.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Docker Compose",
+      "description": "Generate docker-compose for a development environment",
+      "category": "devops",
+      "path": "devops/docker-compose.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Dockerfile",
+      "description": "",
+      "category": "devops",
+      "path": "devops/dockerfile.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Github Actions",
+      "description": "",
+      "category": "devops",
+      "path": "devops/github-actions.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Changelog",
+      "description": "",
+      "category": "documentation",
+      "path": "documentation/changelog.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Openapi Spec",
+      "description": "",
+      "category": "documentation",
+      "path": "documentation/openapi-spec.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Readme",
+      "description": "",
+      "category": "documentation",
+      "path": "documentation/readme.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Code Review",
+      "description": "",
+      "category": "general",
+      "path": "general/code-review.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Debug",
+      "description": "",
+      "category": "general",
+      "path": "general/debug.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Explain",
+      "description": "",
+      "category": "general",
+      "path": "general/explain.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Performance",
+      "description": "Find and fix performance issues in code",
+      "category": "general",
+      "path": "general/performance.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Refactor",
+      "description": "",
+      "category": "general",
+      "path": "general/refactor.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Repository Audit",
+      "description": "Comprehensive repository audit checking TypeScript correctness, imports, tests, configs, and consistency",
+      "category": "general",
+      "path": "general/repository-audit.prompt.md",
+      "mode": "ask",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Security",
+      "description": "",
+      "category": "general",
+      "path": "general/security.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Unit Tests",
+      "description": "",
+      "category": "general",
+      "path": "general/unit-tests.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Branch Name",
+      "description": "",
+      "category": "git",
+      "path": "git/branch-name.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Commit Message",
+      "description": "Generate a commit message in Conventional Commits format",
+      "category": "git",
+      "path": "git/commit-message.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase",
+        "terminal"
+      ]
+    },
+    {
+      "name": "Pr Description",
+      "description": "",
+      "category": "git",
+      "path": "git/pr-description.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Release Notes",
+      "description": "",
+      "category": "git",
+      "path": "git/release-notes.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Flutter State",
+      "description": "",
+      "category": "mobile",
+      "path": "mobile/flutter-state.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Flutter Widget",
+      "description": "",
+      "category": "mobile",
+      "path": "mobile/flutter-widget.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Mobile Performance",
+      "description": "",
+      "category": "mobile",
+      "path": "mobile/mobile-performance.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "React Native Navigation",
+      "description": "",
+      "category": "mobile",
+      "path": "mobile/react-native-navigation.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "React Native Screen",
+      "description": "",
+      "category": "mobile",
+      "path": "mobile/react-native-screen.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Angular Component",
+      "description": "",
+      "category": "stacks/angular",
+      "path": "stacks/angular/angular-component.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Angular Module Routing",
+      "description": "",
+      "category": "stacks/angular",
+      "path": "stacks/angular/angular-module-routing.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Angular Ngrx Store",
+      "description": "",
+      "category": "stacks/angular",
+      "path": "stacks/angular/angular-ngrx-store.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Angular Reactive Forms",
+      "description": "",
+      "category": "stacks/angular",
+      "path": "stacks/angular/angular-reactive-forms.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Angular Service",
+      "description": "",
+      "category": "stacks/angular",
+      "path": "stacks/angular/angular-service.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Go Handler",
+      "description": "",
+      "category": "stacks/go-gin",
+      "path": "stacks/go-gin/go-handler.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Go Middleware",
+      "description": "",
+      "category": "stacks/go-gin",
+      "path": "stacks/go-gin/go-middleware.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Go Repository",
+      "description": "",
+      "category": "stacks/go-gin",
+      "path": "stacks/go-gin/go-repository.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Go Service",
+      "description": "",
+      "category": "stacks/go-gin",
+      "path": "stacks/go-gin/go-service.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Go Testing",
+      "description": "",
+      "category": "stacks/go-gin",
+      "path": "stacks/go-gin/go-testing.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Spring Controller",
+      "description": "Generate a Spring REST Controller with validation, DTO mapping, and exception handling",
+      "category": "stacks/java-spring",
+      "path": "stacks/java-spring/spring-controller.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Spring Repository",
+      "description": "Generate Spring Data JPA repository interfaces, custom queries, and specifications",
+      "category": "stacks/java-spring",
+      "path": "stacks/java-spring/spring-repository.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Spring Security",
+      "description": "",
+      "category": "stacks/java-spring",
+      "path": "stacks/java-spring/spring-security.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Spring Service",
+      "description": "",
+      "category": "stacks/java-spring",
+      "path": "stacks/java-spring/spring-service.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Spring Testing",
+      "description": "",
+      "category": "stacks/java-spring",
+      "path": "stacks/java-spring/spring-testing.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Controller",
+      "description": "Generate a NestJS controller with CRUD endpoints",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/controller.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Dto",
+      "description": "",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/dto.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Guard",
+      "description": "",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/guard.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Interceptor",
+      "description": "Generate a NestJS interceptor",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/interceptor.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase"
+      ]
+    },
+    {
+      "name": "Module",
+      "description": "",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/module.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Service",
+      "description": "",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/service.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Test E2e",
+      "description": "Generate e2e tests for a NestJS module",
+      "category": "stacks/nestjs",
+      "path": "stacks/nestjs/test-e2e.prompt.md",
+      "mode": "agent",
+      "tools": [
+        "codebase",
+        "terminal"
+      ]
+    },
+    {
+      "name": "Nextjs Api Route",
+      "description": "",
+      "category": "stacks/nextjs",
+      "path": "stacks/nextjs/nextjs-api-route.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Nextjs Data Fetching",
+      "description": "",
+      "category": "stacks/nextjs",
+      "path": "stacks/nextjs/nextjs-data-fetching.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Nextjs Middleware",
+      "description": "",
+      "category": "stacks/nextjs",
+      "path": "stacks/nextjs/nextjs-middleware.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Nextjs Page",
+      "description": "",
+      "category": "stacks/nextjs",
+      "path": "stacks/nextjs/nextjs-page.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Nextjs Server Actions",
+      "description": "",
+      "category": "stacks/nextjs",
+      "path": "stacks/nextjs/nextjs-server-actions.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Endpoint",
+      "description": "",
+      "category": "stacks/python-fastapi",
+      "path": "stacks/python-fastapi/endpoint.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Pydantic Model",
+      "description": "",
+      "category": "stacks/python-fastapi",
+      "path": "stacks/python-fastapi/pydantic-model.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Sqlalchemy Model",
+      "description": "",
+      "category": "stacks/python-fastapi",
+      "path": "stacks/python-fastapi/sqlalchemy-model.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Test Pytest",
+      "description": "",
+      "category": "stacks/python-fastapi",
+      "path": "stacks/python-fastapi/test-pytest.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Component",
+      "description": "",
+      "category": "stacks/react",
+      "path": "stacks/react/component.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Context",
+      "description": "",
+      "category": "stacks/react",
+      "path": "stacks/react/context.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Hook",
+      "description": "",
+      "category": "stacks/react",
+      "path": "stacks/react/hook.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Test Rtl",
+      "description": "",
+      "category": "stacks/react",
+      "path": "stacks/react/test-rtl.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Contract Tests",
+      "description": "",
+      "category": "testing",
+      "path": "testing/contract-tests.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Load Tests",
+      "description": "",
+      "category": "testing",
+      "path": "testing/load-tests.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Mutation Testing",
+      "description": "",
+      "category": "testing",
+      "path": "testing/mutation-testing.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Test Data Factory",
+      "description": "",
+      "category": "testing",
+      "path": "testing/test-data-factory.prompt.md",
+      "mode": "agent",
+      "tools": []
+    },
+    {
+      "name": "Test Strategy",
+      "description": "",
+      "category": "testing",
+      "path": "testing/test-strategy.prompt.md",
+      "mode": "agent",
+      "tools": []
+    }
+  ]
+}

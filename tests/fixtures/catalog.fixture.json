@@ -1,0 +1,35 @@
+Minimal test catalog containing 3 entries with different categories, modes, and tools. Used by command tests: list, search, stats.
+
+  {
+      "prompts": [
+        {
+          "name": "Code Review",
+          "description": "Perform thorough code review",
+          "category": "general",
+          "path": "general/code-review.prompt.md",
+          "mode": "agent",
+          "tools": ["codebase"]
+        },
+        {
+          "name": "Unit Test",
+          "description": "Generate unit tests",
+          "category": "testing",
+          "path": "testing/unit-test.prompt.md",
+          "mode": "agent",
+          "tools": ["codebase", "terminal"]
+        },
+        {
+          "name": "Explain Code",
+          "description": "Explain complex code in simple terms",
+          "category": "general",
+          "path": "general/explain-code.prompt.md",
+          "mode": "ask",
+          "tools": []
+        }
+      ],
+      "meta": {
+        "version": "1.0.0",
+        "totalPrompts": 3,
+        "lastUpdated": "2024-01-15T00:00:00Z"
+      }
+    }

@@ -1,0 +1,13 @@
+Definiuje serwis `prompt-library` z build context `.`, opcjami command: `list` (domyślna) i volume mount na `./prompts` dla development.
+
+    version: "3.8"
+
+    services:
+      prompt-library:
+        build: .
+        command: ["list"]
+        volumes:
+          - ./prompts:/app/prompts:ro
+          - ./catalog.json:/app/catalog.json:ro
+
+---

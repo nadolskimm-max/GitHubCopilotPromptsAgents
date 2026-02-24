@@ -1,0 +1,1 @@
+{"version":3,"file":"cursor-sync.d.ts","sourceRoot":"","sources":["../../../src/cli/commands/cursor-sync.ts"],"names":[],"mappings":"AAYA,UAAU,iBAAiB;IACzB,MAAM,CAAC,EAAE,MAAM,CAAC;IAChB,GAAG,CAAC,EAAE,OAAO,CAAC;IACd,QAAQ,CAAC,EAAE,MAAM,CAAC;IAClB,KAAK,CAAC,EAAE,OAAO,CAAC;CACjB;AAED,wBAAsB,iBAAiB,CAAC,OAAO,GAAE,iBAAsB,GAAG,OAAO,CAAC,IAAI,CAAC,CA0DtF"}
